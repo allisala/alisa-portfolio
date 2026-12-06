@@ -23,9 +23,9 @@ export function SiteNav() {
         setMobileProjects(false);
       }
     }
-    function onPointer(event: MouseEvent) {
+    function onPointer(event: globalThis.MouseEvent) {
       const root = document.getElementById("site-header");
-      if (root && !root.contains(event.target as Node)) {
+      if (root && event.target instanceof Node && !root.contains(event.target)) {
         setMenu(false);
         setMobile(false);
       }
