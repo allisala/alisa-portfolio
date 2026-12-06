@@ -73,21 +73,3 @@ Prototype and source links are the `links` array on each project. A `prototype` 
 
 Email and LinkedIn are blank in `src/data/site.ts`. They stay hidden until `email` is a real address and `linkedin` is an `http` or `https` URL. GitHub is [https://github.com/allisala](https://github.com/allisala).
 
-## What could not be fully captured
-
-- **Breathing prototype** (`sweat-warm-75493187.figma.site`) was opened. The city dashboard and proposal builder were saved. Figures in that prototype are labelled illustrative inside the interface itself.
-- **LEAF** interface images are the Figma and Streamlit exports already in the public repository. The live Figma site was not re-photographed for this build.
-- **Compliance Radar** and **TuteMe** Figma prototype links are on the case studies. Fresh screenshots of those prototypes were not captured; the pages use the repository charts and the 2024 portfolio boards instead.
-- **The Auction House** Figma site is linked. The case study uses the repository’s architecture drawing, lot image and measured charts.
-- **Cake & Sip, Explore Me and TuteMe** have no public code repository. They are built from the supplied presentation and the 2024 portfolio.
-- The full source PDFs are not offered as downloads. They stay in `raw-assets/`. A few slides were left out on purpose, including any page that looked like private correspondence and the Cake & Sip page that announces a specific partner venue before that name is confirmed.
-
-## Details that still need confirmation
-
-See [CONTENT_REVIEW.md](CONTENT_REVIEW.md). It lists numbers, names and claims that were checked against the repositories and the supplied files, and the places where those sources disagree or where a decision was made not to publish something.
-
-## Deploy
-
-Any host that runs Next.js will do. On Vercel, import the repository, set `NEXT_PUBLIC_SITE_URL` to the production URL, and use the default build command `npm run build`.
-
-The keychain uses WebGL on desktop and a flat canvas on small or low-power screens. The folders, text and links remain available if that canvas fails.
