@@ -13,114 +13,107 @@ export const menuCategory: Record<string, string> = {
   "compliance-radar": "Risk Analytics & Predictive Modelling",
   "cake-and-sip": "Business Innovation",
   "opinion-diffusion": "Network Science & Computational Modelling",
-  dgtal: "Digital Product Development",
   "explore-me": "Interactive Product Design",
   tuteme: "Educational Technology",
 };
 
-const paper: Record<string, { bg: string; ink: string }> = {
-  breathing: { bg: "#FFFDFD", ink: "#171717" },
-  leaf: { bg: "#0047FF", ink: "#FFFFFF" },
-  "auction-house": { bg: "#44CFCB", ink: "#171717" },
-  "audience-decode": { bg: "#E83151", ink: "#FFFFFF" },
-  "compliance-radar": { bg: "#6A7152", ink: "#FFFFFF" },
-  "cake-and-sip": { bg: "#233329", ink: "#FFFFFF" },
-};
+const folderColors = ["#F5F5F5", "#FFE430", "#D9D9D9"];
+const folderInk = "#212121";
 
 const galleries: Record<string, { main: { src: string; alt: string }; rail: { src: string; alt: string }[] }> = {
   breathing: {
     main: {
-      src: "/projects/covers/breathing-main.png",
-      alt: "Breathing title slide: a Decade of Air Pollution and PM2.5 Risk, with the Accenture team.",
+      src: "/projects/covers/v2-breathing-hero.png",
+      alt: "Breathing title slide: a Decade of Air Pollution and PM2.5 Risk.",
     },
     rail: [
       {
-        src: "/projects/accenture/original/proposal-builder.png",
-        alt: "RespiraBene proposal builder with an interactive map, intervention zones and an estimated PM2.5 impact.",
+        src: "/projects/covers/v2-breathing-a.png",
+        alt: "RespiraBene proposal builder with an interactive map and an estimated PM2.5 impact.",
       },
       {
-        src: "/projects/accenture/original/landing.png",
-        alt: "RespiraBene homepage with a blue hero, Let's Breathe Together Better Air.",
+        src: "/projects/covers/v2-breathing-b.png",
+        alt: "The Breathing team in a hallway, one person holding a laptop open on the project title.",
       },
     ],
   },
   leaf: {
     main: {
-      src: "/projects/covers/leaf-main.png",
-      alt: "LEAF search screen asking what prompt you are looking for, with example searches.",
+      src: "/projects/covers/v2-leaf-hero.png",
+      alt: "Repeated prompt wordmark in pale grey.",
     },
     rail: [
       {
-        src: "/projects/leaf/original/streamlit.png",
-        alt: "Streamlit demo showing pipeline choice, query rewrites, latency and retrieved prompts.",
+        src: "/projects/covers/v2-leaf-a.png",
+        alt: "PromptKaban search screen asking what prompt you are looking for.",
       },
       {
-        src: "/projects/leaf/original/categories.png",
-        alt: "Bar chart of the top prompt categories in the catalogue.",
+        src: "/projects/covers/v2-leaf-b.png",
+        alt: "Table of ranked prompts with categories and scores.",
       },
     ],
   },
   "auction-house": {
     main: {
-      src: "/projects/covers/auction-main.png",
-      alt: "Pixel-art title screen for The Auction House, a serverless auction experiment.",
+      src: "/projects/covers/v2-auction-hero.png",
+      alt: "Retro computer showing a bar chart from the auction experiment.",
     },
     rail: [
       {
-        src: "/projects/auction-house/original/architecture.png",
-        alt: "Diagram titled Behind the Auction: three Azure Functions, two queues and blob storage.",
+        src: "/projects/covers/v2-auction-a.png",
+        alt: "Pixel-art title screen for The Auction House, a serverless auction experiment.",
       },
       {
-        src: "/projects/auction-house/original/cas-clashes.png",
-        alt: "Retro computer screen showing a contention experiment across different numbers of lots.",
+        src: "/projects/covers/v2-auction-b.png",
+        alt: "Diagram titled Behind the Auction: three functions, two queues, and blob storage.",
       },
     ],
   },
   "audience-decode": {
     main: {
-      src: "/projects/covers/audience-main.png",
-      alt: "Audience Analytics chart of average rating and total ratings from 1996 to 2006.",
+      src: "/projects/covers/v2-audience-hero.png",
+      alt: "Chart of platform growth and rating trends from the mid-1990s to the mid-2000s.",
     },
     rail: [
       {
-        src: "/projects/audience-decode/platform-growth.png",
-        alt: "Charts of platform growth, seasonal rating patterns, and rating trends by movie release year.",
+        src: "/projects/covers/v2-audience-a.png",
+        alt: "Orange line chart of average rating by movie release year.",
       },
       {
-        src: "/projects/audience-decode/rating-distribution.png",
-        alt: "Violin plots of rating distributions split by user activity level.",
+        src: "/projects/covers/v2-audience-b.png",
+        alt: "Purple line chart of monthly rating volume from 1996 to 2006.",
       },
     ],
   },
   "compliance-radar": {
     main: {
-      src: "/projects/covers/compliance-main.png",
-      alt: "Compliance risk dashboard listing departments, risk scores, and status.",
+      src: "/projects/covers/v2-compliance-hero.png",
+      alt: "Yellow field of repeated compliance data values.",
     },
     rail: [
       {
-        src: "/projects/compliance-radar/original/regression.png",
-        alt: "Scatter plot of composite risk against compliance score, with a regression line.",
+        src: "/projects/covers/v2-compliance-a.png",
+        alt: "Compliance score cards, an audit trend line, and a chart of top risk drivers.",
       },
       {
-        src: "/projects/compliance-radar/correlation_heatmap_numerical_variables.webp",
-        alt: "Correlation heatmap of the numerical variables in the compliance dataset.",
+        src: "/projects/covers/v2-compliance-b.png",
+        alt: "Compliance risk dashboard listing departments, risk scores, and status.",
       },
     ],
   },
   "cake-and-sip": {
     main: {
-      src: "/projects/covers/cake-main.png",
-      alt: "The Cake & Sip team around a table with the prototype cake, boxes, and a pink flyer.",
+      src: "/projects/covers/v2-cake-illustration.png",
+      alt: "Pink Cake and Sip illustration with wine glasses and a slice of cake.",
     },
     rail: [
       {
-        src: "/projects/cake-and-sip/slides/concept.webp",
-        alt: "Concept slide describing Cake and Sip as a two-hour social cake-decorating event.",
+        src: "/projects/covers/v2-cake-a.png",
+        alt: "The Cake & Sip team around a table with the prototype cake, boxes, and a pink flyer.",
       },
       {
-        src: "/projects/cake-and-sip/slides/voucher.webp",
-        alt: "Photograph of a cake box with a three-pound gift voucher.",
+        src: "/projects/covers/v2-cake-b.png",
+        alt: "Slide reading Let's talk about money, framed by red hearts.",
       },
     ],
   },
@@ -161,8 +154,8 @@ export function FolderStacks() {
               key={project.slug}
               style={{
                 ["--i" as string]: index,
-                ["--folder" as string]: paper[project.slug].bg,
-                ["--ink" as string]: paper[project.slug].ink,
+                ["--folder" as string]: folderColors[index % folderColors.length],
+                ["--ink" as string]: folderInk,
               }}
             >
               <a className="phys-tab" href={`#folder-${project.slug}`} onClick={(event) => focusFolder(event, project.slug, index)}>
@@ -174,8 +167,12 @@ export function FolderStacks() {
                   <div className="phys-aside">
                     <p className="phys-year">{yearsOf(project.meta).at(-1) ?? project.meta}</p>
                     <p className="phys-kind">{project.categoryLabel}</p>
-                    <span className="phys-tick" />
-                    <p className="phys-tags">{project.tags.slice(0, 4).join(", ")}</p>
+                    <div className="phys-marquee">
+                      <div className="phys-marquee-track">
+                        <span>{(project.ticker ?? project.tags).join("  ·  ")}</span>
+                        <span aria-hidden="true">{(project.ticker ?? project.tags).join("  ·  ")}</span>
+                      </div>
+                    </div>
                   </div>
                 </div>
                 <div className="phys-dots" />

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { neighbours } from "@/data/projects";
 import type { Block, Picture, Project } from "@/data/types";
 import { ProjectLink } from "@/components/ProjectLink";
-import { BidFlow, DgtalPhones, ExplorePhones, NetworkSim, RadarMark } from "./Customs";
+import { BidFlow, ExplorePhones, NetworkSim, RadarMark } from "./Customs";
 import { PrototypeFrame } from "./PrototypeFrame";
 import { SlideViewer } from "./SlideViewer";
 
@@ -106,7 +106,6 @@ function Blocks({ blocks }: { blocks: Block[] }) {
           if (block.id === "radar") return <RadarMark key={index} />;
           if (block.id === "network") return <NetworkSim key={index} />;
           if (block.id === "bidflow") return <BidFlow key={index} />;
-          if (block.id === "dgtal-phones") return <DgtalPhones key={index} />;
           return <ExplorePhones key={index} />;
         }
         return null;

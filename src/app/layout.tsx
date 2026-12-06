@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     template: "%s — Alisa Lamina",
   },
   description:
-    "Independent portfolio of Alisa Lamina. Selected work across design, artificial intelligence and innovation.",
+    "Independent portfolio of Alisa Lamina. Selected work across design, artificial intelligence, and innovation.",
   openGraph: {
     title: "Alisa Lamina — Ideas into reality",
-    description: "Exploring what happens when creativity, technology and business meet.",
+    description: "Exploring what happens when creativity, technology, and business meet.",
     type: "website",
     locale: "en_GB",
   },

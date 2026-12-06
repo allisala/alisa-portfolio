@@ -9,6 +9,15 @@ import type { Picture, Project } from "@/data/types";
 import { ImageLightbox } from "@/components/ImageLightbox";
 import { SlideViewer } from "@/components/project/SlideViewer";
 
+function Presentation({ project, slides }: { project: Project; slides: Picture[] }) {
+  if (!slides.length) return null;
+  return (
+    <div className="viewer-slot">
+      <SlideViewer slides={slides} label={project.slidesLabel || "Project presentation"} />
+    </div>
+  );
+}
+
 function Shot({ image, onOpen }: { image: Picture; onOpen: (image: Picture) => void }) {
   if (!image.src) return null;
   return (
@@ -92,39 +101,25 @@ export function ProjectArticle({ project }: { project: Project }) {
                 ))}
               </div>
             ) : null}
-            {section.title === "Project presentation" && slides.length ? (
-              <div className="viewer-slot">
-                <SlideViewer slides={slides} label={project.slidesLabel || "Project presentation"} />
-              </div>
-            ) : null}
+            {section.title === "Project presentation" ? <Presentation project={project} slides={slides} /> : null}
           </div>
         </section>
       ))}
-      {slides.length && !presentationInStory ? (
+      {!presentationInStory && slides.length ? (
         <section className="case-block">
-          <h2>{project.slidesLabel || "Project presentation"}</h2>
-          <div className="viewer-slot">
-            <SlideViewer slides={slides} label={project.slidesLabel || "Project presentation"} />
-          </div>
+          <h2>Project presentation</h2>
+          <Presentation project={project} slides={slides} />
         </section>
       ) : null}
 
       <section className="closer">
-        <Image
-          src="/about/portrait.webp"
-          alt="Alisa Lamina outdoors in a herringbone coat and sunglasses, with a Highland cow in the field behind her."
-          width={1400}
-          height={900}
-        />
-        <div>
-          <h2>That’s it</h2>
-          <p>Want to see another project?</p>
-          {next ? (
-            <Link className="next-btn" href={`/works/${next.slug}`}>
-              Next: {next.folderTitle} →
-            </Link>
-          ) : null}
-        </div>
+        <h2>That’s it</h2>
+        <p>Want to see another project?</p>
+        {next ? (
+          <Link className="next-btn" href={`/works/${next.slug}`}>
+            Next: {next.folderTitle} →
+          </Link>
+        ) : null}
       </section>
       {open ? <ImageLightbox image={open} onClose={() => setOpen(null)} /> : null}
     </article>

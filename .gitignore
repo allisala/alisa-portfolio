@@ -11,3 +11,4 @@ next-env.d.ts
 # Larger than GitHub allows in a repository
 raw-assets/PORTFOLIO_2024.pdf
 raw-assets/Breathing: a decade of air pollution.pdf
+public/projects/breathing/slides.pdf

@@ -5,17 +5,28 @@ export const projects: Project[] = [
     slug: "breathing",
     number: "01",
     title: "Breathing: Air Pollution Forecasting & Civic Platform",
-    folderTitle: "Breathing",
+    folderTitle: "RespiraBene: ML-Powered Civic Platform",
     subtitle: "Can we use historical air pollution data not only to predict future air quality, but also to improve the places where we live?",
     color: "#D8E4EC",
     categories: ["technology", "design"],
     categoryLabel: "Data science / Product design",
     tags: ["Python", "Pandas", "NumPy", "Scikit-learn", "XGBoost", "GeoPandas", "Plotly", "SHAP", "Geospatial Analysis", "Figma"],
+    ticker: [
+      "Data inspection & cleaning",
+      "Dataset integration & merging",
+      "Exploratory data analysis (EDA)",
+      "Feature engineering & selection",
+      "Geospatial data analysis",
+      "Machine learning modelling",
+      "Spatial & temporal model validation",
+      "Interactive 3D data visualisation",
+      "Product conceptualisation & UI design",
+    ],
     meta: "November 2025 – April 2026",
     context: "LUISS University × Accenture — Grand Challenge",
     featured: true,
     summary:
-      "Can we use historical air pollution data not only to predict future air quality, but also to improve the places where we live?",
+      "Together with my team, I explored a decade of environmental data and developed machine learning models to forecast PM2.5 concentrations. I then turned our research into RespiraBene, a civic platform concept where citizens can propose urban interventions and explore their potential environmental impact. We won the Accenture Challenge!",
     archiveSummary:
       "A decade of European air pollution data, machine learning forecasts, and RespiraBene, a civic platform concept. Winner of the Accenture Grand Challenge.",
     intro: [
@@ -24,7 +35,7 @@ export const projects: Project[] = [
     facts: [
       { value: "10 years", label: "2015–2024" },
       { value: "468k", label: "Observations in the initial air quality dataset" },
-      { value: "3", label: "Core experiences: risk mapping, exploration and policy scenarios" },
+      { value: "3", label: "Core experiences: risk mapping, exploration, and policy scenarios" },
     ],
     links: [
       { label: "Explore prototype", href: "https://sweat-warm-75493187.figma.site", kind: "prototype" },
@@ -32,16 +43,14 @@ export const projects: Project[] = [
       { label: "Accenture", href: "https://www.accenture.com/en", kind: "partner" },
     ],
     embedUrl: "https://sweat-warm-75493187.figma.site",
-    slidesLabel: "Selected slides from the project presentation",
-    slides: [
-      { src: "/projects/accenture/slides/title.webp", alt: "Title slide for Breathing: a Decade of Air Pollution and PM2.5 Risk, credited to the Grand Challenge team and Accenture." },
-      { src: "/projects/accenture/slides/three-models.webp", alt: "Slide comparing Model A, Model B and Model C and the time and spatial evaluation splits." },
-      { src: "/projects/accenture/slides/product-home.webp", alt: "RespiraBene product concept homepage, a civic platform for monitoring PM2.5." },
-      { src: "/projects/accenture/slides/community-proposals.webp", alt: "RespiraBene community proposals screen from the product concept." },
-    ],
+    slidesLabel: "Full slide deck",
+    slides: Array.from({ length: 25 }, (_, index) => ({
+      src: `/projects/breathing/deck/${String(index + 1).padStart(2, "0")}.jpg`,
+      alt: `Breathing presentation, slide ${index + 1} of 25.`,
+    })),
     hero: {
       src: "/projects/accenture/original/proposal-builder.png",
-      alt: "RespiraBene proposal builder with an interactive map, intervention zones and an estimated PM2.5 impact.",
+      alt: "RespiraBene proposal builder with an interactive map, intervention zones, and an estimated PM2.5 impact.",
     },
     side: [
       { src: "/projects/accenture/original/cover.png", alt: "Presentation cover: a Decade of Air Pollution and PM2.5 Risk." },
@@ -61,8 +70,8 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "Air pollution varies across geography, seasons, urban environments and human activity. The challenge was to understand these relationships and present them in a way that supports exploration and informed decision-making.",
-              "Breathing was a four-person Grand Challenge. The public repository lists Alisa Lamina, Yelena Shabanova, Alena Seliutina and Luis Fernando Henriquez Patino. The modelling work studies PM2.5 across Italy. The interface is a product concept, not a deployed environmental service.",
+              "Air pollution varies across geography, seasons, urban environments, and human activity. The challenge was to understand these relationships and present them in a way that supports exploration and informed decision-making.",
+              "Breathing was a four-person Grand Challenge. The public repository lists Alisa Lamina, Yelena Shabanova, Alena Seliutina, and Luis Fernando Henriquez Patino. The modelling work studies PM2.5 across Italy. The interface is a product concept, not a deployed environmental service.",
             ],
           },
         ],
@@ -76,23 +85,23 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "The interactive prototype is published as RespiraBene. Its own credit line attributes the idea, concept and design to Alisa Lamina. It is a Figma prototype, not a production application.",
-              "Inside the prototype, a city dashboard, a map and a proposal builder let someone move from a place to a possible intervention. The interface states that displayed values are illustrative, and that impact estimates are scenarios rather than guarantees.",
+              "The interactive prototype is published as RespiraBene. Its own credit line attributes the idea, concept, and design to Alisa Lamina. It is a Figma prototype, not a production application.",
+              "Inside the prototype, a city dashboard, a map, and a proposal builder let someone move from a place to a possible intervention. The interface states that displayed values are illustrative, and that impact estimates are scenarios rather than guarantees.",
             ],
           },
           {
             kind: "features",
             items: [
               { title: "Pollution risk map", text: "The proposal builder maps PM2.5 intensity and lets a visitor draw zones. It is a way to look at geographical differences, not a live regulatory map." },
-              { title: "City exploration", text: "The dashboard opens on a chosen city, with an air-quality reading marked as an estimate. The research behind it also compared monitoring stations by type, area and altitude." },
-              { title: "Policy simulation", text: "Green areas, traffic zones and airflow concerns can be placed on the map. The prototype describes the result as an expected scenario. It is not evidence of a proven causal policy effect." },
+              { title: "City exploration", text: "The dashboard opens on a chosen city, with an air-quality reading marked as an estimate. The research behind it also compared monitoring stations by type, area, and altitude." },
+              { title: "Policy simulation", text: "Green areas, traffic zones, and airflow concerns can be placed on the map. The prototype describes the result as an expected scenario. It is not evidence of a proven causal policy effect." },
             ],
           },
           {
             kind: "figure",
             image: {
               src: "/projects/accenture/product/proposal-builder.webp",
-              alt: "Interactive map in the RespiraBene proposal builder, with a PM2.5 colour scale and tools for green areas, traffic zones and airflow.",
+              alt: "Interactive map in the RespiraBene proposal builder, with a PM2.5 colour scale and tools for green areas, traffic zones, and airflow.",
               caption: "Prototype screen. Estimates are labelled as scenarios.",
             },
           },
@@ -156,15 +165,15 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "The technical work combines environmental data integration, geospatial processing, feature engineering and machine learning. The team compared models built for different jobs: prediction, interpretation and policy-oriented exploration.",
+              "The technical work combines environmental data integration, geospatial processing, feature engineering, and machine learning. The team compared models built for different jobs: prediction, interpretation, and policy-oriented exploration.",
               "Sources documented in the repository include EEA air quality statistics for 2015–2024, OpenAQ monthly PM2.5, Open-Meteo weather, ISTAT boundaries, UN and ISTAT population, and CORINE land cover for a green-space ratio. Missing cities were recovered with spatial joins. Physically impossible negative measurements were removed. Monthly models use lag features so the forecast can see the previous months.",
             ],
           },
           {
             kind: "features",
             items: [
-              { title: "Model A — Random Forest and XGBoost", text: "Uses environmental, spatial and contextual features, without co-pollutant history. It is the model aimed at policy-style exploration, because it does not depend on previous pollution levels a city cannot directly edit." },
-              { title: "Model B — Random Forest with lags", text: "Adds PM2.5 history, rolling statistics and lagged pollutants. On the spatial split it was the strongest predictor in the published comparison." },
+              { title: "Model A — Random Forest and XGBoost", text: "Uses environmental, spatial, and contextual features, without co-pollutant history. It is the model aimed at policy-style exploration, because it does not depend on previous pollution levels a city cannot directly edit." },
+              { title: "Model B — Random Forest with lags", text: "Adds PM2.5 history, rolling statistics, and lagged pollutants. On the spatial split it was the strongest predictor in the published comparison." },
               { title: "Model C — Ridge regression", text: "A linear baseline on the same features as Model A, kept for signed coefficients and a simpler point of comparison. SHAP was used to interpret the tree models." },
             ],
           },
@@ -197,7 +206,7 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "The repository recommends a dual use: Model B when the question is forecasting, because pollution is temporally persistent, and Model A when the question is a what-if about variables such as green ratio, weather and urban context. Those what-ifs are model scenarios.",
+              "The repository recommends a dual use: Model B when the question is forecasting, because pollution is temporally persistent, and Model A when the question is a what-if about variables such as green ratio, weather, and urban context. Those what-ifs are model scenarios.",
             ],
           },
           {
@@ -216,16 +225,28 @@ export const projects: Project[] = [
     slug: "leaf",
     number: "02",
     title: "LEAF: AI-Powered Prompt Search Engine",
-    folderTitle: "LEAF",
+    folderTitle: "PromptKaban: AI Behind Prompts",
     subtitle: "Finding the right AI prompt should be as intuitive as describing what you want to achieve.",
     color: "#D8E5B8",
     categories: ["technology", "design"],
     categoryLabel: "AI / Search systems / Product design",
     tags: ["Python", "PyTorch", "Hugging Face Transformers", "Sentence Transformers", "FAISS", "BM25", "Scikit-learn", "Ollama", "Flan-T5", "Streamlit", "Plotly", "Figma"],
+    ticker: [
+      "Text preprocessing",
+      "Semantic embeddings",
+      "Vector similarity search (FAISS)",
+      "Keyword-based retrieval (BM25)",
+      "LLM-powered query rewriting",
+      "Hybrid search & rank fusion",
+      "Cross-encoder reranking",
+      "Search quality & latency evaluation",
+      "Product design & interactive prototyping",
+    ],
     meta: "2026",
     context: "AI Techniques course with industry partner LEAF",
     featured: true,
-    summary: "Finding the right AI prompt should be as intuitive as describing what you want to achieve.",
+    summary:
+      "Finding the right AI prompt shouldn't depend on knowing the right keywords. In collaboration with LEAF, we developed an intelligent search engine that understands the meaning and intent behind a user's request. Alongside developing and evaluating different search approaches, I designed PromptKaban, a product concept that makes complex AI retrieval technology accessible through a simple, intuitive interface.",
     archiveSummary:
       "A hybrid search engine for about 20,000 AI prompts, built with LEAF, and PromptKaban, the product concept for discovering and reusing them.",
     intro: ["Finding the right AI prompt should be as intuitive as describing what you want to achieve."],
@@ -240,7 +261,7 @@ export const projects: Project[] = [
       alt: "PromptKaban search page asking what prompt you are looking for.",
     },
     side: [
-      { src: "/projects/leaf/original/streamlit.png", alt: "Streamlit demo showing pipeline choice, query rewrites, latency and retrieved prompts." },
+      { src: "/projects/leaf/original/streamlit.png", alt: "Streamlit demo showing pipeline choice, query rewrites, latency, and retrieved prompts." },
       { src: "/projects/leaf/original/categories.png", alt: "Bar chart of the top prompt categories in the catalogue." },
     ],
     sections: [
@@ -254,7 +275,7 @@ export const projects: Project[] = [
             kind: "paragraphs",
             text: [
               "As AI tools become more widely used, discovering useful prompts becomes an information retrieval problem. The project investigates how someone can move from a general intention to relevant prompt content with less unnecessary searching.",
-              "LEAF, the industry partner, provided the PromptKaban dataset: about 20,000 prompts and 20 metadata fields. This was a four-person course project. The repository credits Alisa Lamina with the product concept and the interface design, and lists her across conceptualisation, project administration, methodology, software, visualisation and formal analysis, alongside Maiia Kopalina, Alice Rossi and Andrea Cipolla.",
+              "LEAF, the industry partner, provided the PromptKaban dataset: about 20,000 prompts and 20 metadata fields. This was a four-person course project. The repository credits Alisa Lamina with the product concept and the interface design, and lists her across conceptualisation, project administration, methodology, software, visualisation, and formal analysis, alongside Maiia Kopalina, Alice Rossi, and Andrea Cipolla.",
             ],
           },
         ],
@@ -275,7 +296,7 @@ export const projects: Project[] = [
             kind: "steps",
             items: [
               { title: "Start a search", text: "A natural-language query, such as a request for a professional cold email, is the entry point in both the prototype and the demo." },
-              { title: "Read the results", text: "The engine returns ranked prompts from the catalogue, with scores that can be opened into semantic, popularity, quality and freshness components." },
+              { title: "Read the results", text: "The engine returns ranked prompts from the catalogue, with scores that can be opened into semantic, popularity, quality, and freshness components." },
               { title: "Inspect the prompt", text: "Each result keeps the prompt text and the metadata used in ranking, so a person can judge it before reuse." },
               { title: "Compare pipelines", text: "The prototype’s A/B view and the demo’s pipeline selector show baseline, agentic without reranking, and the full agentic stack." },
             ],
@@ -320,8 +341,8 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "The repository implements a hybrid search stack in Python. A sentence-transformer embeds the query and the prompts. FAISS runs dense cosine search, with a scikit-learn fallback if FAISS is unavailable. BM25 supplies lexical matching. The two lists are fused. A cross-encoder, ms-marco-MiniLM-L-6-v2, reranks the candidates. A final score blends that relevance with popularity, a quality proxy and an exponential freshness decay with a 180-day half-life.",
-              "An optional rewriting layer can paraphrase the query through Ollama, a Flan-T5 model, or a heuristic fallback, then fuse the lists with reciprocal rank fusion. MMR removes near-duplicates. Intent detection changes the metadata weights for coding, marketing, data analysis and creative writing.",
+              "The repository implements a hybrid search stack in Python. A sentence-transformer embeds the query and the prompts. FAISS runs dense cosine search, with a scikit-learn fallback if FAISS is unavailable. BM25 supplies lexical matching. The two lists are fused. A cross-encoder, ms-marco-MiniLM-L-6-v2, reranks the candidates. A final score blends that relevance with popularity, a quality proxy, and an exponential freshness decay with a 180-day half-life.",
+              "An optional rewriting layer can paraphrase the query through Ollama, a Flan-T5 model, or a heuristic fallback, then fuse the lists with reciprocal rank fusion. MMR removes near-duplicates. Intent detection changes the metadata weights for coding, marketing, data analysis, and creative writing.",
             ],
           },
           {
@@ -355,19 +376,31 @@ export const projects: Project[] = [
     slug: "compliance-radar",
     number: "03",
     title: "Compliance Radar: Risk Analytics & Predictive Modelling",
-    folderTitle: "Compliance Radar",
-    subtitle: "How can organisational data help identify risks, inconsistencies and areas that require attention?",
+    folderTitle: "Predictive Compliance Risk Intelligence",
+    subtitle: "How can organisational data help identify risks, inconsistencies, and areas that require attention?",
     color: "#FFE52F",
     categories: ["technology"],
     categoryLabel: "Machine learning / Business intelligence",
     tags: ["Python", "SQL", "SQLite", "Pandas", "NumPy", "Scikit-learn", "Matplotlib", "Seaborn", "Statistical Analysis", "Feature Engineering", "Classification", "Clustering"],
+    ticker: [
+      "Relational database querying (SQL)",
+      "Data inspection & cleaning",
+      "Missing data analysis & imputation",
+      "Data inconsistency detection",
+      "Feature engineering",
+      "Classification model development",
+      "Model comparison & validation",
+      "Risk scoring & segmentation",
+      "Business intelligence dashboard design",
+    ],
     meta: "2025",
     context: "Team project · Alisa Lamina, Maiia Kopalina, Filippa Gronberg, Evelina Ristovska",
     featured: true,
-    summary: "How can organisational data help identify risks, inconsistencies and areas that require attention?",
+    summary:
+      "Organisations collect enormous amounts of data, but knowing what deserves attention is a different challenge. My team and I explored organisational compliance data, investigated inconsistencies, and developed predictive models to identify departments at risk of non-compliance. I translated our analytical findings into a dashboard concept designed to help decision-makers understand, compare, and prioritise risks.",
     archiveSummary:
       "A collaborative study of departmental compliance data, from cleaning a relational database to interpretable risk models and a dashboard prototype.",
-    intro: ["How can organisational data help identify risks, inconsistencies and areas that require attention?"],
+    intro: ["How can organisational data help identify risks, inconsistencies, and areas that require attention?"],
     links: [
       {
         label: "Explore prototype",
@@ -380,7 +413,7 @@ export const projects: Project[] = [
       "https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/proto/GnJryat65SNnaWi7gYcsVM/--PP---Compliance-Radar?node-id=64-2352&scaling=scale-down&content-scaling=fixed&starting-point-node-id=64%3A2352",
     hero: {
       src: "/projects/compliance-radar/original/dashboard.png",
-      alt: "Compliance risk dashboard listing departments, risk scores and status.",
+      alt: "Compliance risk dashboard listing departments, risk scores, and status.",
     },
     side: [
       { src: "/projects/compliance-radar/original/regression.png", alt: "Scatter plot of composite risk against compliance score, with a regression line." },
@@ -395,7 +428,7 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "The project studies organisational compliance indicators: operational, structural and behavioural signals around departments. The aim is not to replace human judgement. It is to help a decision-maker see where further attention may be needed.",
+              "The project studies organisational compliance indicators: operational, structural, and behavioural signals around departments. The aim is not to replace human judgement. It is to help a decision-maker see where further attention may be needed.",
               "After cleaning, the working table held 424 departments. Non-compliance was defined from the distribution of the existing compliance score: a department at or below 55, the 25th percentile in this dataset.",
             ],
           },
@@ -411,7 +444,7 @@ export const projects: Project[] = [
             kind: "features",
             items: [
               { title: "Risk prediction", text: "Logistic regression estimates the probability that a department falls on the non-compliant side of the threshold. The score is a probability, not a verdict." },
-              { title: "Risk profiling", text: "K-means groups those probabilities into low, medium and high bands. A second experiment builds composite risk and compliance indices and compares them." },
+              { title: "Risk profiling", text: "K-means groups those probabilities into low, medium, and high bands. A second experiment builds composite risk and compliance indices and compares them." },
               { title: "Recommendations", text: "The model’s coefficients are turned into possible next steps: which factors push risk up, and what a department might change. They are suggestions from the model, not prescribed policy." },
               { title: "Inconsistency detection", text: "A separate check flags departments that combine strong support conditions with a very high predicted risk. The repository describes this as an early-warning signal, not proof of unfair treatment." },
             ],
@@ -455,16 +488,16 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "Three classifiers were compared: logistic regression, support vector classification and histogram gradient boosting. The write-up says they performed similarly and selects logistic regression because its coefficients can be read. It describes that model’s ROC-AUC as high, but the repository summary does not publish a single ROC-AUC figure for the logistic regression itself, so none is shown here.",
-              "The learning curve is described as showing moderate overfitting, with a gap of about 0.026 between training and test. Risk bands come from a three-group k-means on the predicted probability: centroids at 0.05, 0.45 and 0.90, with boundaries at 0.27 and 0.69.",
-              "A second experiment trains a random forest to separate historically high-risk departments from the others, then turns feature importances into a composite risk index and a composite compliance strength factor. For that forest, the repository reports training accuracy of 0.94, test accuracy of 0.892 and a ROC-AUC of 0.862. A linear comparison of the two indices is reported with a correlation of −0.81. These numbers describe performance on this dataset and split. They are not guaranteed real-world performance.",
+              "Three classifiers were compared: logistic regression, support vector classification, and histogram gradient boosting. The write-up says they performed similarly and selects logistic regression because its coefficients can be read. It describes that model’s ROC-AUC as high, but the repository summary does not publish a single ROC-AUC figure for the logistic regression itself, so none is shown here.",
+              "The learning curve is described as showing moderate overfitting, with a gap of about 0.026 between training and test. Risk bands come from a three-group k-means on the predicted probability: centroids at 0.05, 0.45, and 0.90, with boundaries at 0.27 and 0.69.",
+              "A second experiment trains a random forest to separate historically high-risk departments from the others, then turns feature importances into a composite risk index and a composite compliance strength factor. For that forest, the repository reports training accuracy of 0.94, test accuracy of 0.892, and a ROC-AUC of 0.862. A linear comparison of the two indices is reported with a correlation of −0.81. These numbers describe performance on this dataset and split. They are not guaranteed real-world performance.",
             ],
           },
           {
             kind: "pair",
             images: [
               { src: "/projects/compliance-radar/confusion_matrices.webp", alt: "Confusion matrices for the classification models.", caption: "Model comparison on the classification task." },
-              { src: "/projects/compliance-radar/noncomplaint_risks_clusters.webp", alt: "Three clusters of predicted non-compliance risk.", caption: "Low, medium and high bands from k-means." },
+              { src: "/projects/compliance-radar/noncomplaint_risks_clusters.webp", alt: "Three clusters of predicted non-compliance risk.", caption: "Low, medium, and high bands from k-means." },
             ],
           },
           {
@@ -483,17 +516,28 @@ export const projects: Project[] = [
     slug: "auction-house",
     number: "04",
     title: "The Auction House: Serverless Distributed System",
-    folderTitle: "The Auction House",
+    folderTitle: "Serverless Distributed System for Online Auctions",
     subtitle: "What happens when 100 people try to place a bid on the same item at the same time?",
     color: "#D6D6D6",
     categories: ["technology"],
     categoryLabel: "Cloud engineering / Distributed systems",
     tags: ["Python", "Microsoft Azure", "Azure Functions", "Azure Queue Storage", "Azure Blob Storage", "Application Insights", "HTTP APIs", "Serverless Architecture", "Optimistic Concurrency Control", "Matplotlib", "Figma"],
+    ticker: [
+      "Distributed system architecture",
+      "Python backend development",
+      "REST API development",
+      "Azure Functions & Blob Storage",
+      "Asynchronous message queues",
+      "Concurrent request processing",
+      "Optimistic concurrency control (ETags)",
+      "Load testing & latency analysis",
+      "Interactive pixel-art prototyping",
+    ],
     meta: "Autumn 2026",
     context: "Individual project · a technical prototype, not a commercial auction",
     featured: true,
     summary:
-      "What happens when 100 people try to place a bid on the same item at the same time?",
+      "I built a serverless auction system using Microsoft Azure to explore how distributed applications handle concurrency, scalability, and reliability. To make the technical architecture easier to understand, I also designed a pixel-art auction experience that visually illustrates what happens behind the scenes.",
     archiveSummary:
       "A serverless auction on Microsoft Azure that accepts concurrent bids, keeps one valid price, and shows the difference between acknowledging a request and finishing the work.",
     intro: ["What happens when 100 people try to place a bid on the same item at the same time?"],
@@ -507,7 +551,7 @@ export const projects: Project[] = [
       alt: "Pixel-art start screen for The Auction House, a serverless auction experiment.",
     },
     side: [
-      { src: "/projects/auction-house/original/architecture.png", alt: "Diagram titled Behind the Auction: three Azure Functions, two queues and blob storage." },
+      { src: "/projects/auction-house/original/architecture.png", alt: "Diagram titled Behind the Auction: three Azure Functions, two queues, and blob storage." },
       { src: "/projects/auction-house/original/cas-clashes.png", alt: "Retro computer screen showing a contention experiment across different numbers of lots." },
       { src: "/projects/auction-house/original/http-latency.png", alt: "Graph of Azure HTTP latency as the number of simultaneous bids increases." },
     ],
@@ -544,7 +588,7 @@ export const projects: Project[] = [
             image: {
               src: "/projects/auction-house/lots.webp",
               alt: "Fictional lots used in the experiment: Victorian pocket watch, unsigned painting, and a 1934 typewriter.",
-              caption: "The three lots used in the study. Starting prices were £120, £500 and £80.",
+              caption: "The three lots used in the study. Starting prices were £120, £500, and £80.",
             },
           },
         ],
@@ -558,8 +602,8 @@ export const projects: Project[] = [
           {
             kind: "steps",
             items: [
-              { title: "Receive the bid", text: "receive_bid is an HTTP-triggered function. It validates the JSON, stores the request in blob storage and leaves a pointer on the incoming-bids queue." },
-              { title: "Process and validate", text: "process_bid is triggered by that queue. It reads the lot, judges the offer and tries to update the lot." },
+              { title: "Receive the bid", text: "receive_bid is an HTTP-triggered function. It validates the JSON, stores the request in blob storage, and leaves a pointer on the incoming-bids queue." },
+              { title: "Process and validate", text: "process_bid is triggered by that queue. It reads the lot, judges the offer, and tries to update the lot." },
               { title: "Update the auction state", text: "The write uses the blob’s ETag. If another invocation changed the lot first, the write fails and the function rereads the latest state. It tries the conditional write up to 12 times." },
               { title: "Record the result", text: "record_result writes one outcome file per bid. A repeated delivery overwrites the same path, so the record stays idempotent under at-least-once queue delivery." },
             ],
@@ -569,7 +613,7 @@ export const projects: Project[] = [
             kind: "figure",
             image: {
               src: "/projects/auction-house/architecture.webp",
-              alt: "Architecture diagram showing receive_bid, process_bid, record_result, two queues and blob paths.",
+              alt: "Architecture diagram showing receive_bid, process_bid, record_result, two queues, and blob paths.",
               caption: "The deployed shape: one Function App, two queues, one blob container.",
             },
           },
@@ -607,7 +651,7 @@ export const projects: Project[] = [
           {
             kind: "pair",
             images: [
-              { src: "/projects/auction-house/azure-http-latency.webp", alt: "HTTP latency chart for 1, 10, 50 and 100 concurrent bids.", caption: "Measured HTTP replies on Azure." },
+              { src: "/projects/auction-house/azure-http-latency.webp", alt: "HTTP latency chart for 1, 10, 50, and 100 concurrent bids.", caption: "Measured HTTP replies on Azure." },
               { src: "/projects/auction-house/azure-e2e-by-batch.webp", alt: "Log-to-log completion time for separated Azure batches.", caption: "Log interval from queued bid to recorded result." },
             ],
           },
@@ -631,35 +675,41 @@ export const projects: Project[] = [
   {
     slug: "cake-and-sip",
     number: "05",
-    title: "Cake & Sip: Business Innovation & Customer Acquisition",
-    folderTitle: "Cake & Sip",
+    title: "Cake&Sip: Business Innovation & Customer Acquisition",
+    folderTitle: "Cake&Sip: Business Innovation for a Bakery",
     subtitle: "How can an artisan bakery attract a younger audience without changing what makes it special?",
     color: "#FF91B5",
     categories: ["innovation", "design"],
     categoryLabel: "Business innovation / Experience design",
     tags: ["Business Strategy", "Customer Acquisition", "Market Research", "Financial Modelling", "Marketing", "Service Design", "Figma"],
+    ticker: [
+      "Customer interviews & observation",
+      "Customer segmentation",
+      "Market opportunity identification",
+      "Business concept development",
+      "Pricing strategy",
+      "Cost & revenue forecasting",
+      "Break-even analysis",
+      "Customer acquisition & retention strategy",
+      "Physical prototyping & pilot planning",
+    ],
     meta: "September – December 2026",
     context: "University of Leeds — Innovation in Practice · Team Kneading Change",
     featured: true,
-    summary: "How can an artisan bakery attract a younger audience without changing what makes it special?",
+    summary:
+      "How can an independent bakery reach a younger audience without a large marketing budget? Explore Cake&Sip and find out! The project received second prize at the University of Leeds.",
     archiveSummary:
-      "A customer-acquisition concept for Northern Grain Co-op: a social cake-decorating evening, a bakery voucher, a financial model and a physical prototype.",
+      "A customer-acquisition concept for Northern Grain Co-op: a social cake-decorating evening, a bakery voucher, a financial model, and a physical prototype.",
     intro: ["How can an artisan bakery attract a younger audience without changing what makes it special?"],
     links: [],
-    slidesLabel: "Selected slides from the project presentation",
-    slides: [
-      { src: "/projects/cake-and-sip/slides/stop-scrolling.webp", alt: "Pink and red title slide: Stop scrolling, start decorating, with Northern Grain Co-op." },
-      { src: "/projects/cake-and-sip/slides/concept.webp", alt: "Concept slide describing Cake and Sip as a two-hour social cake-decorating event." },
-      { src: "/projects/cake-and-sip/slides/experience.webp", alt: "Slide listing the evening: meet friends, learn from a baker, design a cake, and find a voucher in the box." },
-      { src: "/projects/cake-and-sip/slides/voucher.webp", alt: "Photograph of a cake box with a three-pound gift voucher." },
-      { src: "/projects/cake-and-sip/slides/prototype.webp", alt: "Prototype slide with the team, a decorated cake and a voucher." },
-      { src: "/projects/cake-and-sip/slides/session-estimate.webp", alt: "Slide of the proposed session estimate: 560 pounds revenue, 429 pounds costs, 131 pounds surplus." },
-      { src: "/projects/cake-and-sip/slides/pilot.webp", alt: "Next step slide proposing a four-week pilot." },
-      { src: "/projects/cake-and-sip/slides/voucher-prototype.webp", alt: "Printed voucher prototypes for three pounds at Northern Grain." },
-    ],
+    slidesLabel: "Full slide deck",
+    slides: Array.from({ length: 51 }, (_, index) => ({
+      src: `/projects/cake-and-sip/deck/${String(index + 1).padStart(2, "0")}.jpg`,
+      alt: `Cake & Sip presentation, slide ${index + 1} of 51.`,
+    })),
     hero: {
       src: "/projects/cake-and-sip/photos/prototype-development.webp",
-      alt: "Students around a table with decorated cakes, cake boxes and a Cake and Sip leaflet during prototype development.",
+      alt: "Students around a table with decorated cakes, cake boxes, and a Cake and Sip leaflet during prototype development.",
     },
     side: [
       { src: "/projects/cake-and-sip/slides/voucher.webp", alt: "Close view of a cake and a three-pound bakery voucher in the box.", caption: "Voucher prototype" },
@@ -675,7 +725,7 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "Northern Grain Co-op is an independent worker-owned bakery built around craftsmanship, quality and community. The challenge was to attract new customers while keeping investment low, protecting staff capacity and respecting the bakery’s values.",
+              "Northern Grain Co-op is an independent worker-owned bakery built around craftsmanship, quality, and community. The challenge was to attract new customers while keeping investment low, protecting staff capacity, and respecting the bakery’s values.",
               "The presentation frames about 80% of current customers as returning customers: people who discover the bakery have a reason to come back. The open question was how a younger audience discovers it in the first place.",
             ],
           },
@@ -690,7 +740,7 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "Cake & Sip is a proposed two-hour social cake-decorating event, delivered by professional bakers in partnership with local venues. Participants decorate their own cakes, spend time with friends and take their creations home. It was developed as a concept and a physical prototype. It is not presented here as a commercially launched programme.",
+              "Cake & Sip is a proposed two-hour social cake-decorating event, delivered by professional bakers in partnership with local venues. Participants decorate their own cakes, spend time with friends, and take their creations home. It was developed as a concept and a physical prototype. It is not presented here as a commercially launched programme.",
             ],
           },
           {
@@ -721,14 +771,14 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "The team built a physical prototype to explore how the experience could look and feel: decorated cakes, take-home packaging, printed promotional materials, bakery vouchers and a proposed sequence for the guest.",
+              "The team built a physical prototype to explore how the experience could look and feel: decorated cakes, take-home packaging, printed promotional materials, bakery vouchers, and a proposed sequence for the guest.",
             ],
           },
           {
             kind: "figure",
             image: {
               src: "/projects/cake-and-sip/photos/prototype-development.webp",
-              alt: "The project group seated around prototype cakes, boxes and a pink Cake and Sip card.",
+              alt: "The project group seated around prototype cakes, boxes, and a pink Cake and Sip card.",
               caption: "From concept to physical prototype — developing the Cake & Sip experience.",
             },
           },
@@ -751,9 +801,9 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "The presentation works through a proposed session for 16 guests at £35. It estimates £560 of revenue at full capacity, £429.06 of session costs and an estimated surplus of £130.94, or 23.4%. Break-even in that model is 13 paying guests. A £25 ticket was estimated to miss break-even. These are illustrative financial scenarios from the deck. They are not achieved revenue.",
-              "Staffing in the same estimate is a baker for four hours, an assistant for four hours and a coordinator for three hours. The co-op would bring cakes, tools and expertise. A partner venue would bring the room and, where agreed, drinks. Reusable decorating equipment was estimated at £190, spread across ten sessions in the model.",
-              "The risks the team named are the ones that move the margin: venue cost, staff time, and whether the tickets actually sell. Advance booking was proposed so ingredients could follow confirmed attendance. The recommended next step is a four-week pilot with a student society — four events, 64 places — to test demand, operations and voucher redemption before any wider claim.",
+              "The presentation works through a proposed session for 16 guests at £35. It estimates £560 of revenue at full capacity, £429.06 of session costs, and an estimated surplus of £130.94, or 23.4%. Break-even in that model is 13 paying guests. A £25 ticket was estimated to miss break-even. These are illustrative financial scenarios from the deck. They are not achieved revenue.",
+              "Staffing in the same estimate is a baker for four hours, an assistant for four hours, and a coordinator for three hours. The co-op would bring cakes, tools, and expertise. A partner venue would bring the room and, where agreed, drinks. Reusable decorating equipment was estimated at £190, spread across ten sessions in the model.",
+              "The risks the team named are the ones that move the margin: venue cost, staff time, and whether the tickets actually sell. Advance booking was proposed so ingredients could follow confirmed attendance. The recommended next step is a four-week pilot with a student society — four events, 64 places — to test demand, operations, and voucher redemption before any wider claim.",
             ],
           },
           {
@@ -786,7 +836,7 @@ export const projects: Project[] = [
     slug: "opinion-diffusion",
     number: "06",
     title: "How Opinions Spread: Social Network Analysis",
-    folderTitle: "How Opinions Spread",
+    folderTitle: "Computational Social Network Modelling",
     subtitle: "Does interacting with other people while consuming media change how opinions and content spread?",
     color: "#DAD5EC",
     categories: ["research"],
@@ -795,7 +845,8 @@ export const projects: Project[] = [
     meta: "September 2026 – Present",
     context: "In progress",
     featured: false,
-    summary: "Does interacting with other people while consuming media change how opinions and content spread?",
+    summary:
+      "I'm interested in how the opinions of others influence the way we think, particularly in online environments where people consume and discuss content together. In my ongoing bachelor's thesis, I explore these dynamics through social network analysis, mathematical modelling, and computational simulations, investigating the roles of homophily, conformity, and group interactions in opinion formation.",
     archiveSummary:
       "An ongoing bachelor’s thesis on whether social interaction around media changes how opinions and content spread.",
     intro: ["Does interacting with other people while consuming media change how opinions and content spread?"],
@@ -836,7 +887,7 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "The research draws on social network analysis and computational models of opinion dynamics. Methods, implementation and findings will be added as the work progresses. There is no dataset, experimental result or performance figure to report yet.",
+              "The research draws on social network analysis and computational models of opinion dynamics. Methods, implementation, and findings will be added as the work progresses. There is no dataset, experimental result, or performance figure to report yet.",
             ],
           },
         ],
@@ -860,7 +911,7 @@ export const projects: Project[] = [
     slug: "tuteme",
     number: "07",
     title: "TuteMe: Peer-to-Peer Learning Platform",
-    folderTitle: "TuteMe",
+    folderTitle: "TuteMe: Notes From Students To Students",
     subtitle: "Sometimes, the best explanation of a difficult subject comes from another student.",
     color: "#B5D8B9",
     categories: ["design", "innovation"],
@@ -869,9 +920,10 @@ export const projects: Project[] = [
     meta: "2020 · 1 year",
     context: "Four-person team · Alisa Lamina, project lead · about one year",
     featured: false,
-    summary: "Sometimes, the best explanation of a difficult subject comes from another student.",
+    summary:
+      "Some of the most useful learning resources come from students themselves. With this idea in mind, I led a team of four to develop TuteMe, a platform concept where students could share, discover, and exchange study notes. It was my first experience bringing a team together around a product idea, exploring user needs, and turning a concept into an interactive prototype.",
     archiveSummary:
-      "A peer-to-peer learning platform I led with a four-person team for a year, for sharing lectures, summaries and explanations.",
+      "A peer-to-peer learning platform I led with a four-person team for a year, for sharing lectures, summaries, and explanations.",
     intro: ["Sometimes, the best explanation of a difficult subject comes from another student."],
     links: [
       {
@@ -882,14 +934,14 @@ export const projects: Project[] = [
     ],
     embedUrl:
       "https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/proto/zqsItBqdt22KMEa4rIsIwv/tuteme?node-id=258-3&scaling=scale-down&content-scaling=fixed&starting-point-node-id=258%3A3",
-    slidesLabel: "Pages from the 2024 portfolio",
-    slides: [4, 5, 6, 7, 8, 9, 10].map((n) => ({
-      src: `/projects/tuteme/spread-${String(n).padStart(2, "0")}.webp`,
-      alt: `TuteMe portfolio spread, page ${n}, showing the original interface design.`,
+    slidesLabel: "Full slide deck",
+    slides: Array.from({ length: 9 }, (_, index) => ({
+      src: `/projects/tuteme/deck/${String(index + 1).padStart(2, "0")}.jpg`,
+      alt: `TuteMe presentation, slide ${index + 1} of 9.`,
     })),
     hero: {
       src: "/projects/tuteme/spread-05.webp",
-      alt: "TuteMe main page design from the early portfolio, with tutors, summaries and filters.",
+      alt: "TuteMe main page design from the early portfolio, with tutors, summaries, and filters.",
     },
     side: [
       { src: "/projects/tuteme/spread-06.webp", alt: "Tutor and summary cards from the TuteMe design." },
@@ -905,7 +957,7 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "TuteMe is a platform concept for discovering, sharing and reviewing educational summaries and learning materials across subjects. The early portfolio describes it as a place to find a personal explanation of a topic, and to build a community around that exchange.",
+              "TuteMe is a platform concept for discovering, sharing, and reviewing educational summaries and learning materials across subjects. The early portfolio describes it as a place to find a personal explanation of a topic, and to build a community around that exchange.",
               "I led a four-person team for about a year and worked on the product design. The project received recognition during my IB school years. The portfolio does not attach a specific award name to TuteMe, so none is added here.",
             ],
           },
@@ -913,9 +965,9 @@ export const projects: Project[] = [
             kind: "features",
             items: [
               { title: "Profiles", text: "Registering makes someone a tutor, beginning as a beginner and becoming a pro after enough summaries and a sufficient rating." },
-              { title: "Search and filtering", text: "The main page gathers top tutors, top summaries and filters so a subject can be approached through people or through materials." },
+              { title: "Search and filtering", text: "The main page gathers top tutors, top summaries, and filters so a subject can be approached through people or through materials." },
               { title: "Previews, reviews, comments", text: "Every material has a preview and a conversation around it, so a reader can judge the explanation before committing." },
-              { title: "Optional payment", text: "The concept keeps features free unless a tutor sets a price on viewing, saving or downloading. A preview can stop at a paywall." },
+              { title: "Optional payment", text: "The concept keeps features free unless a tutor sets a price on viewing, saving, or downloading. A preview can stop at a paywall." },
             ],
           },
         ],
@@ -929,22 +981,22 @@ export const projects: Project[] = [
           {
             kind: "paragraphs",
             text: [
-              "The interface drawings in the 2024 portfolio are in Russian. They are shown as they were designed. Sign-up, the main page, tutor and summary cards, search, the summary preview and the account are the core of the flow.",
-              "The same portfolio records the tools as Figma, Python and Microsoft Excel. What is visible here is the product design. The Figma link opens the original prototype.",
+              "The interface drawings in the 2024 portfolio are in Russian. They are shown as they were designed. Sign-up, the main page, tutor and summary cards, search, the summary preview, and the account are the core of the flow.",
+              "The same portfolio records the tools as Figma, Python, and Microsoft Excel. What is visible here is the product design. The Figma link opens the original prototype.",
             ],
           },
           {
             kind: "figure",
             image: {
               src: "/projects/tuteme/spread-05.webp",
-              alt: "Portfolio board of the TuteMe main page, filters, top tutors and top summaries.",
-              caption: "Main page. Labels on the board mark filters, tutors, summaries and the profile.",
+              alt: "Portfolio board of the TuteMe main page, filters, top tutors, and top summaries.",
+              caption: "Main page. Labels on the board mark filters, tutors, summaries, and the profile.",
             },
           },
           {
             kind: "pair",
             images: [
-              { src: "/projects/tuteme/spread-06.webp", alt: "Cards for a tutor and a summary, annotated with grade, subject, rating and status.", caption: "Tutor card and summary card." },
+              { src: "/projects/tuteme/spread-06.webp", alt: "Cards for a tutor and a summary, annotated with grade, subject, rating, and status.", caption: "Tutor card and summary card." },
               { src: "/projects/tuteme/spread-09.webp", alt: "Summary preview with a price and comments, for tutors who charge to continue.", caption: "A preview that can ask for payment to continue." },
             ],
           },
@@ -964,7 +1016,7 @@ export const projects: Project[] = [
             kind: "paragraphs",
             text: [
               "TuteMe was a chance to think about more than a set of screens. The free-to-use default, the optional price, the rating that unlocks a pro status, and the comments around each summary were all ways of asking how a student community might sustain itself.",
-              "It did not become a launched company. It was the project where I first spent a year taking one educational idea through a team, a structure and a designed service.",
+              "It did not become a launched company. It was the project where I first spent a year taking one educational idea through a team, a structure, and a designed service.",
             ],
           },
         ],
@@ -975,8 +1027,8 @@ export const projects: Project[] = [
     slug: "explore-me",
     number: "08",
     title: "Explore Me: Interactive Mental Health Stories",
-    folderTitle: "Explore Me",
-    subtitle: "The first project I researched, designed and presented at the age of 14.",
+    folderTitle: "Explore Me: Mental Health App",
+    subtitle: "The first project I researched, designed, and presented at the age of 14.",
     color: "#F2DFBD",
     categories: ["design"],
     categoryLabel: "Product concept / Mental wellbeing / Design",
@@ -984,22 +1036,23 @@ export const projects: Project[] = [
     meta: "2021 · 6 months",
     context: "First product concept · Engineers of the Future",
     featured: false,
-    summary: "The first project I researched, designed and presented at the age of 14.",
+    summary:
+      "At 14, I wanted to make learning about mental health more approachable. I created Explore Me, an app concept that introduces psychological difficulties through interactive stories and illustrated characters. From initial research to storytelling, illustration, and interface design, I developed the project independently. What started as a personal idea went on to receive recognition at two student innovation competitions.",
     archiveSummary:
       "An interactive storytelling platform about mental health, developed in 2021. Winner of the Breakthrough competition and the Engineers of the Future conference.",
-    intro: ["The first project I researched, designed and presented at the age of 14."],
+    intro: ["The first project I researched, designed, and presented at the age of 14."],
     links: [],
-    slidesLabel: "Pages from the 2024 portfolio",
-    slides: [14, 15, 16, 17].map((n) => ({
-      src: `/projects/explore-me/spread-${String(n).padStart(2, "0")}.webp`,
-      alt: `Explore Me portfolio spread, page ${n}.`,
+    slidesLabel: "Full slide deck",
+    slides: Array.from({ length: 5 }, (_, index) => ({
+      src: `/projects/explore-me/deck/${String(index + 1).padStart(2, "0")}.jpg`,
+      alt: `Explore Me presentation, slide ${index + 1} of 5.`,
     })),
     hero: {
-      src: "/projects/explore-me/screen-home.webp",
-      alt: "Original Explore Me home screen asking who you would like to explore, with illustrated character cards.",
+      src: "/projects/explore-me/phone.jpg",
+      alt: "A phone on a stone surface showing the Explore Me story screen.",
     },
     side: [
-      { src: "/projects/explore-me/screen-story.webp", alt: "Story profile for the character Aristarch Romanovich." },
+      { src: "/projects/explore-me/stage.jpg", alt: "Students on stage at an awards ceremony, with balloons and a presentation screen behind them." },
       { src: "/projects/explore-me/photos/conference.webp", alt: "A young presenter at a wooden podium beneath a slide of survey pie charts." },
     ],
     sections: [
@@ -1028,7 +1081,7 @@ export const projects: Project[] = [
             kind: "paragraphs",
             text: [
               "The original screens are organised as a small library. A home page offers characters “for you” and others that are popular. A favourites shelf keeps the ones a reader returns to. A story profile introduces the character, a reading time, and themes such as depression or chronic fatigue, then offers a start button. Search and a simple account sit beside that.",
-              "The characters drawn in the concept include Aristarch Romanovich, Little Mary and Antony. Some interface labels are in Russian, because that is how the screens were made. They are preserved here.",
+              "The characters drawn in the concept include Aristarch Romanovich, Little Mary, and Antony. Some interface labels are in Russian, because that is how the screens were made. They are preserved here.",
             ],
           },
           { kind: "custom", id: "explore-phones" },
@@ -1082,123 +1135,40 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "dgtal",
-    number: "09",
-    title: "DGTAL: Digital Fashion Platform",
-    folderTitle: "DGTAL",
-    subtitle: "What if fashion could exist beyond physical clothing?",
-    color: "#C5C9E0",
-    categories: ["design", "innovation"],
-    categoryLabel: "Digital fashion / Product design",
-    tags: ["Figma", "Fusion 360", "Blender", "3D Modelling", "Interface Design"],
-    meta: "2022 · 2 months",
-    context: "Individual concept · Figma, Fusion 360, Blender",
-    featured: false,
-    summary: "What if fashion could exist beyond physical clothing?",
-    archiveSummary:
-      "A two-month independent concept from 2022 for a platform where digital fashion designers could share virtual garments.",
-    intro: ["What if fashion could exist beyond physical clothing?"],
-    links: [],
-    slidesLabel: "Pages from the 2024 portfolio",
-    slides: [11, 12, 13].map((n) => ({
-      src: `/projects/dgtal/spread-${String(n).padStart(2, "0")}.webp`,
-      alt: `DGTAL portfolio spread, page ${n}.`,
-    })),
-    hero: {
-      src: "/projects/dgtal/screen-main.webp",
-      alt: "DGTAL home screen showing a digital garment over a photograph, with a Russian title and a price of 1000 rubles.",
-    },
-    side: [
-      { src: "/projects/dgtal/screen-buy.webp", alt: "DGTAL product screen with an add-to-cart control in Russian." },
-      { src: "/projects/dgtal/screen-scanner.webp", alt: "DGTAL scanner screen with a camera view of a white vest." },
-    ],
-    sections: [
-      {
-        id: "overview",
-        nav: "Overview",
-        kicker: "The motivation",
-        title: "Fashion, technology, and the problem of having too much.",
-        blocks: [
-          {
-            kind: "paragraphs",
-            text: [
-              "DGTAL came from an interest in fashion, technology and the environmental pressure associated with overconsumption. The portfolio frames digital fashion as another creative direction: a place where designers could publish augmented-reality clothing.",
-              "The project does not demonstrate that a digital garment reduces environmental impact. That question is left open. What the work does show is a two-month independent concept, made with Figma, Fusion 360 and Blender.",
-            ],
-          },
-        ],
-      },
-      {
-        id: "product",
-        nav: "Product",
-        kicker: "The experience",
-        title: "Browse, search, buy, scan.",
-        blocks: [
-          {
-            kind: "paragraphs",
-            text: [
-              "The original mobile concept has four stops. The home page scrolls through digital looks. Search filters them — the Russian chips on the board read “women’s” and “evening.” A product screen carries the garment and an add-to-cart action. A scanner opens the camera, which is where the augmented try-on was imagined.",
-              "Prices on the boards are shown in rubles, as designed. The interface language is Russian and has not been redrawn.",
-            ],
-          },
-          { kind: "custom", id: "dgtal-phones" },
-        ],
-      },
-      {
-        id: "process",
-        nav: "Process",
-        kicker: "The creative process",
-        title: "Research, a moodboard, then the phone.",
-        blocks: [
-          {
-            kind: "paragraphs",
-            text: [
-              "The portfolio page for the process pairs a short research note on fast fashion with a moodboard and the modelling challenge: an augmented-reality clothing app assumes some understanding of 3D. The realised screens sit on the following board.",
-            ],
-          },
-          {
-            kind: "figure",
-            image: {
-              src: "/projects/dgtal/spread-12.webp",
-              alt: "DGTAL development board with research notes and a moodboard.",
-              caption: "Development spread from the 2024 portfolio, pages covering research and references.",
-            },
-          },
-          {
-            kind: "figure",
-            image: {
-              src: "/projects/dgtal/spread-13.webp",
-              alt: "Four phone mockups labelled main page, search, buy and scanner.",
-              caption: "The four original screens, kept in the portfolio’s own layout.",
-            },
-          },
-        ],
-      },
-    ],
-  },
-  {
     slug: "audience-decode",
     number: "10",
     title: "Audience Analytics & Recommendation Systems",
-    folderTitle: "Audience Analytics",
-    subtitle: "What can millions of movie ratings tell us about audience behaviour, content performance and personalisation?",
+    folderTitle: "Audience Analytics & Personalisation",
+    subtitle: "What can millions of movie ratings tell us about audience behaviour, content performance, and personalisation?",
     color: "#F7F1E8",
     categories: ["technology", "research"],
     categoryLabel: "Research / Data analysis",
     tags: ["Python", "Pandas", "NumPy", "SciPy", "Scikit-learn", "Matplotlib", "Seaborn", "PCA", "Sparse Matrices", "Unsupervised Learning"],
+    ticker: [
+      "Large-scale dataset processing",
+      "Data cleaning & deduplication",
+      "Exploratory data analysis",
+      "Statistical & temporal analysis",
+      "User behaviour analysis",
+      "Feature engineering",
+      "User & movie clustering",
+      "Clustering performance evaluation",
+      "Hybrid recommendation system design",
+    ],
     meta: "2025",
     context: "Movie ratings and viewer activity",
     featured: false,
-    summary: "What can millions of movie ratings tell us about audience behaviour, content performance and personalisation?",
+    summary:
+      "Behind millions of movie ratings are people with very different tastes, habits, and expectations. I analysed over 3.6 million ratings to understand audience behaviour, discover patterns in engagement, and identify distinct user and movie segments. The findings became the foundation for a proposed personalised recommendation system that goes beyond simply suggesting the most popular content.",
     archiveSummary:
       "An individual study of more than 3.6 million movie ratings, audience and content segments, and how those segments could support recommendations.",
-    intro: ["What can millions of movie ratings tell us about audience behaviour, content performance and personalisation?"],
+    intro: ["What can millions of movie ratings tell us about audience behaviour, content performance, and personalisation?"],
     links: [
       { label: "View source code", href: "https://github.com/allisala/Audience-Decode-321961", kind: "code" },
     ],
     hero: {
       src: "/projects/audience-decode/platform-growth.png",
-      alt: "Three charts of platform growth, seasonal rating patterns and trends by movie release year.",
+      alt: "Three charts of platform growth, seasonal rating patterns, and trends by movie release year.",
     },
     side: [
       {
@@ -1218,7 +1188,6 @@ const projectOrder = [
   "compliance-radar",
   "cake-and-sip",
   "opinion-diffusion",
-  "dgtal",
   "explore-me",
   "tuteme",
 ];

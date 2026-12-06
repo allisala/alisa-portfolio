@@ -21,7 +21,7 @@ export type Block =
   | { kind: "pair"; images: Picture[] }
   | { kind: "note"; text: string }
   | { kind: "table"; caption: string; headers: string[]; rows: string[][] }
-  | { kind: "custom"; id: "radar" | "network" | "bidflow" | "dgtal-phones" | "explore-phones" };
+  | { kind: "custom"; id: "radar" | "network" | "bidflow" | "explore-phones" };
 
 export type Section = {
   id: string;
@@ -41,6 +41,7 @@ export type Project = {
   categories: Category[];
   categoryLabel: string;
   tags: string[];
+  ticker?: string[];
   meta: string;
   context?: string;
   featured: boolean;

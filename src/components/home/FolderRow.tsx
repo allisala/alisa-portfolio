@@ -12,7 +12,6 @@ const tint: Record<string, string> = {
   "opinion-diffusion": "#ddd6f2",
   tuteme: "#f4e6c4",
   "explore-me": "#d5e7f4",
-  dgtal: "#e8e8e8",
   "audience-decode": "#f6e7b4",
 };
 

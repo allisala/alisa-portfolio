@@ -95,7 +95,7 @@ function Card({
     if (!node) return;
     node.rotation.z = -0.04;
     const lift = reduce ? 0 : Math.sin(state.clock.elapsedTime * 0.9) * 0.08;
-    node.position.y = 0.05 + lift;
+    node.position.y = -0.22 + lift;
     if (spin.current.active) {
       spin.current.t += delta / 1.35;
       const t = Math.min(1, spin.current.t);
@@ -116,7 +116,7 @@ function Card({
   const depth = 0.008;
 
   return (
-    <group ref={group} position={[compact ? 0.04 : 0, 0.05, 0]} scale={compact ? 0.48 : 0.58} onClick={startSpin} onPointerEnter={startSpin}>
+    <group ref={group} position={[compact ? 0.04 : 0, -0.22, 0]} scale={compact ? 0.64 : 0.82} onClick={startSpin} onPointerEnter={startSpin}>
         {front ? (
           <mesh position={[0, 0, depth / 2]} renderOrder={2}>
           <planeGeometry args={[width, height]} />
@@ -152,7 +152,7 @@ function CardShadow() {
   return (
     <ContactShadows
       ref={ref}
-      position={[0.32, -0.78, 0]}
+      position={[0.32, -1.79, 0]}
       opacity={0.34}
       scale={8}
       blur={2.5}
@@ -223,7 +223,8 @@ export function StudentCard() {
       {visible ? (
         <Boundary>
           <Canvas
-            camera={{ position: [0.05, 0.04, 4.55], fov: 28 }}
+            camera={{ position: [0.2, 1.15, 5.7], fov: 36 }}
+            onCreated={({ camera }) => camera.lookAt(0.2, -0.95, 0)}
             dpr={[1, 1.6]}
             gl={{ antialias: true, alpha: true }}
             style={{ width: "100%", height: "100%", cursor: "pointer" }}

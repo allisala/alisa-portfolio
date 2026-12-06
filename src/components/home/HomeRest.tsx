@@ -11,7 +11,7 @@ export function HomeRest() {
       <div className="archive-entry">
         <p className="label">Also in the archive</p>
         <h2>The archive.</h2>
-        <p className="lede">A collection of experiments, ideas and projects across technology, design and business.</p>
+        <p className="lede">A collection of experiments, ideas, and projects across technology, design, and business.</p>
         <div className="mini-index">
           {rest.map((project) => (
             <ProjectLink key={project.slug} href={`/works/${project.slug}`} color={project.color} className="mini-row">
@@ -41,7 +41,7 @@ export function HomeRest() {
         </figure>
         <div>
           <h2>A little about me</h2>
-          <p>I&apos;ve been making things since I was 14. Over time, my interests have moved between creative projects, business and technology.</p>
+          <p>I&apos;ve been making things since I was 14. Over time, my interests have moved between creative projects, business, and technology.</p>
           <p>I&apos;m currently studying Management and AI at LUISS and spending a semester at the University of Leeds.</p>
           <p>I like understanding how things work, but I enjoy making them even more.</p>
           <div className="actions">

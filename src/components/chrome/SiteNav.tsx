@@ -83,7 +83,7 @@ export function SiteNav() {
       </a>
       <div className="nav-bar">
         <Link href="/" onClick={closeAll}>
-          Alisa Lamina
+          Home
         </Link>
         <nav className="nav-links" aria-label="Primary">
           <button type="button" className="nav-projects" aria-expanded={menu} aria-controls="project-menu" onClick={() => setMenu((value) => !value)}>

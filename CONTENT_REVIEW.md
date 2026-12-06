@@ -89,14 +89,6 @@ From the same portfolio, pages 14–17, and the conference photograph.
 - Public claim matches your brief: Engineers of the Future, presented at 14.
 - **Not published.** Portfolio page 18 also lists a Breakthrough prize at School No. 1575 (2021) and a performance at the MGK conference (2021), and dates Engineers of the Future to 2022. Say if those should be added.
 
-## DGTAL
-
-Portfolio pages 11–13.
-
-- Independent, about two months. Tools: Figma, Fusion 360, Blender. These match your brief.
-- The portfolio’s motivation text makes strong claims about fast fashion, extinction and labour. The site keeps the motivation as an interest in overconsumption and does not claim that the concept reduces environmental impact.
-- Screens are the original Russian interface. No new garments were generated.
-
 ## Photographs
 
 | File | Used as |

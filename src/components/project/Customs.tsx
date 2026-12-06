@@ -126,13 +126,6 @@ export function BidFlow() {
   );
 }
 
-const dgtal = [
-  ["/projects/dgtal/screen-main.webp", "Home. The Russian title reads “PODUSHKI dress”, priced at 1000 rubles."],
-  ["/projects/dgtal/screen-search.webp", "Search, with filters for women’s and evening wear."],
-  ["/projects/dgtal/screen-buy.webp", "Product view. The button reads “Add to cart”."],
-  ["/projects/dgtal/screen-scanner.webp", "Scanner, the imagined augmented try-on."],
-] as const;
-
 const explore = [
   ["/projects/explore-me/screen-home.webp", "Home: who would you like to explore?"],
   ["/projects/explore-me/screen-favorites.webp", "Favourites shelf."],
@@ -151,10 +144,6 @@ function Phones({ items }: { items: readonly (readonly [string, string])[] }) {
       ))}
     </div>
   );
-}
-
-export function DgtalPhones() {
-  return <Phones items={dgtal} />;
 }
 
 export function ExplorePhones() {

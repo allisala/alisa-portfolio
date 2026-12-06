@@ -2,29 +2,41 @@ import Image from "next/image";
 
 export function AboutView() {
   return (
-    <div className="page-wrap paper-page about-close" style={{ minHeight: "auto", color: "#141414" }}>
-      <div className="about-split">
+    <section className="about-page" aria-labelledby="about-title">
+      <div className="about-page-grid">
+        <div className="about-page-lead">
+        <h1 id="about-title">A little about me</h1>
+        <div className="about-page-copy hero-copy">
+          <p>
+            My interests sit somewhere between computer science, design,
+            <br />
+            and entrepreneurship.
+          </p>
+          <p>
+            I started building my own projects at 14. What began with
+            <br />
+            designing digital products gradually grew into an interest
+            <br />
+            in the technology behind them.
+          </p>
+          <p>Today, I work with AI, data, and software, bringing a creative perspective to technical problems.</p>
+          <a className="text-link" href="#contact">
+            Get in touch
+          </a>
+        </div>
+        </div>
         <figure>
-          <Image
-            src="/about/portrait.webp"
-            alt="Alisa Lamina in a herringbone coat and sunglasses, with a Highland cow in the field behind her."
-            width={1200}
-            height={1600}
-          />
+          <div className="about-photo">
+            <Image
+              src="/about/portrait.webp"
+              alt="Alisa Lamina in a herringbone coat and sunglasses, with a Highland cow in the field behind her."
+              width={1200}
+              height={1600}
+            />
+          </div>
           <figcaption>A rare moment away from my laptop.</figcaption>
         </figure>
-        <div>
-          <h1>A little about me</h1>
-          <p>I&apos;ve been making things since I was 14. Over time, my interests have moved between creative projects, business and technology.</p>
-          <p>I&apos;m currently studying Management and AI at LUISS and spending a semester at the University of Leeds.</p>
-          <p>I like understanding how things work, but I enjoy making them even more.</p>
-          <div className="actions">
-            <a href="#contact" className="text-link">
-              Get in touch
-            </a>
-          </div>
-        </div>
       </div>
-    </div>
+    </section>
   );
 }
